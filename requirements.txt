@@ -1,0 +1,18 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+jupyterlab
+ipykernel
+notebook
+psutil
+
+torch
+onnx
+onnxruntime
+
+# Verification (install separately):
+# https://github.com/Verified-Intelligence/auto_LiRPA
+# https://github.com/Verified-Intelligence/alpha-beta-CROWN
